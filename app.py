@@ -21,7 +21,7 @@ except ImportError:
 load_dotenv()
 
 # 🚨 THE BRAIN: Add your API key here!
-os.environ['GOOGLE_API_KEY'] = "AIzaSyAMkt6UdOA-lUKCx4cU3Cm-4yIavDpOlmM"
+os.environ['GOOGLE_API_KEY'] = "AIzaSyCf4dC4_aolp3N1KC6ySo97r5jBZUFoTA4"
 llm = ChatGoogleGenerativeAI(model="gemini-2.5-flash", temperature=0.1)
 
 # --- DECENTRALIZED AGENT INITIALIZATION ---
@@ -57,33 +57,100 @@ with st.sidebar:
     st.divider()
     st.caption(f"Zynd / P3AI Node v3.0\nSDK Status: {'🟢 ACTIVE' if st.session_state.p3_agent else '🟡 STANDBY'}")
 
-# --- ADVANCED CYBERPUNK CSS ENGINE ---
+# --- MODERN CLINICAL UI CSS ENGINE ---
+# --- ENTERPRISE CAD DARK THEME CSS ---
 st.markdown("""
     <style>
-    .stApp { background-color: #050810; color: #e0e6ed; font-family: 'Inter', sans-serif; }
+    /* Deep slate background for professional SaaS dark mode */
+    .stApp { background-color: #0d1117; color: #c9d1d9; font-family: 'Inter', sans-serif; }
+    
     #MainMenu {visibility: hidden;} footer {visibility: hidden;} 
-    [data-testid="stVerticalBlockBorderWrapper"] { background: rgba(12, 18, 30, 0.85) !important; border-radius: 12px !important; box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.6) !important; border: 1px solid rgba(0, 255, 136, 0.1) !important; }
-    .agent-header { font-size: 1.1rem; font-weight: 800; letter-spacing: 1.5px; text-transform: uppercase; margin-bottom: 12px; padding-bottom: 8px; display: flex; align-items: center; }
-    .head-vitals { color: #ff3366; border-bottom: 2px solid #ff3366; }
-    .head-id { color: #b142f5; border-bottom: 2px solid #b142f5; }
-    .head-fin { color: #ffd700; border-bottom: 2px solid #ffd700; }
-    .head-ai { color: #00d2ff; border-bottom: 2px solid #00d2ff; }
-    .head-grid { color: #00ff88; border-bottom: 2px solid #00ff88; }
-    .micro-text { font-size: 0.75rem; color: #8892b0; font-family: 'Courier New', monospace; letter-spacing: 1px; margin-bottom: 5px; }
-    .terminal-text { font-family: 'Courier New', Courier, monospace; font-size: 0.85rem; color: #00ff88; background: #010a05; padding: 10px; border-radius: 5px; border-left: 3px solid #00ff88; min-height: 80px;}
-    .sos-takeover { background: repeating-linear-gradient(45deg, #4a0000, #4a0000 10px, #8b0000 10px, #8b0000 20px); border: 2px solid #ff0000; border-radius: 8px; padding: 10px; text-align: center; color: white; font-weight: 900; font-size: 1.3rem; letter-spacing: 2px; animation: strobe 0.5s infinite; margin-bottom: 15px; }
-    @keyframes strobe { 0% { opacity: 1; } 50% { opacity: 0.8; } 100% { opacity: 1; } }
-    .live-blinker { display: inline-block; width: 10px; height: 10px; background-color: #ff3366; border-radius: 50%; margin-right: 8px; animation: blink 1s infinite; }
-    @keyframes blink { 50% { opacity: 0; } }
+    
+    /* Clean, elevated cards with subtle borders */
+    [data-testid="stVerticalBlockBorderWrapper"] { 
+        background: #161b22 !important; 
+        border-radius: 10px !important; 
+        box-shadow: 0 4px 20px rgba(0, 0, 0, 0.4) !important; 
+        border: 1px solid #30363d !important; 
+    }
+    
+    /* Professional Section Headers */
+    .agent-header { 
+        font-size: 1.05rem; 
+        font-weight: 700; 
+        color: #8b949e; 
+        text-transform: uppercase;
+        letter-spacing: 1px;
+        margin-bottom: 15px; 
+        padding-bottom: 8px; 
+        display: flex; 
+        align-items: center; 
+        border-bottom: 1px solid #30363d;
+    }
+    
+    /* Distinct Medical/System Accents */
+    .head-vitals { color: #ff7b72; border-bottom-color: #ff7b72; }
+    .head-id { color: #79c0ff; border-bottom-color: #79c0ff; }
+    .head-fin { color: #d2a8ff; border-bottom-color: #d2a8ff; }
+    .head-ai { color: #56d364; border-bottom-color: #56d364; }
+    .head-grid { color: #e3b341; border-bottom-color: #e3b341; }
+    
+    .micro-text { font-size: 0.8rem; color: #8b949e; margin-bottom: 5px; font-weight: 600; }
+    
+    /* Professional System Audit Log (No longer hacker-style) */
+    .clinical-log { 
+        font-family: 'Consolas', monospace;
+        font-size: 0.85rem; 
+        color: #c9d1d9; 
+        background: #0d1117; 
+        padding: 12px; 
+        border-radius: 6px; 
+        border-left: 3px solid #79c0ff; 
+        min-height: 80px;
+        max-height: 150px; 
+        overflow-y: auto; 
+    }
+    
+    /* Serious SOS Alert */
+    .sos-takeover { 
+        background: rgba(255, 51, 102, 0.15); 
+        border: 2px solid #ff3366; 
+        border-radius: 8px; 
+        padding: 12px; 
+        text-align: center; 
+        color: #ff3366; 
+        font-weight: 900; 
+        font-size: 1.2rem; 
+        letter-spacing: 2px;
+        text-transform: uppercase;
+        margin-bottom: 15px; 
+        box-shadow: 0 0 15px rgba(255, 51, 102, 0.5);
+        animation: siren-glow 1.2s infinite alternate; 
+    }
+    @keyframes siren-glow { 
+        from { box-shadow: 0 0 10px rgba(255, 51, 102, 0.3), inset 0 0 5px rgba(255, 51, 102, 0.2); } 
+        to { box-shadow: 0 0 30px rgba(255, 51, 102, 0.9), inset 0 0 15px rgba(255, 51, 102, 0.6); } 
+    }
+    
+    .live-blinker { 
+        display: inline-block; 
+        width: 10px; 
+        height: 10px; 
+        background-color: #ff7b72; 
+        border-radius: 50%; 
+        margin-right: 8px; 
+        animation: blink 1.5s infinite; 
+    }
+    @keyframes blink { 50% { opacity: 0.3; } }
     </style>
 """, unsafe_allow_html=True)
 
 top_left, top_right = st.columns([3, 1])
 with top_left:
-    st.markdown("<h1 style='margin-bottom: 0;'><span style='color:#00ff88;'>ZYND</span> PROTOCOL OS // V3.0</h1>", unsafe_allow_html=True)
-    st.markdown("<div class='micro-text'>P3AI DECENTRALIZED INTEROPERABILITY LAYER | MULTI-AGENT SWARM ACTIVE</div>", unsafe_allow_html=True)
+    st.markdown("<h1 style='margin-bottom: 0; color: #1d3557;'>Zynd CAD Healthcare System - Golden Hour Response</h1>", unsafe_allow_html=True)
+    st.markdown("<div class='micro-text'>INTEGRATED EMERGENCY DISPATCH & AGENT SWARM</div>", unsafe_allow_html=True)
 with top_right:
-    st.markdown("<div style='text-align: right; margin-top: 15px;'><span class='live-blinker'></span><span style='font-weight: bold; color: #ff3366; letter-spacing: 2px;'>LIVE TELEMETRY STREAM</span></div>", unsafe_allow_html=True)
+    st.markdown("<div style='text-align: right; margin-top: 15px;'><span class='live-blinker'></span><span style='font-weight: bold; color: #e63946; letter-spacing: 1px;'>LIVE TELEMETRY</span></div>", unsafe_allow_html=True)
 st.divider()
 
 if "is_running" not in st.session_state:
@@ -157,8 +224,8 @@ if st.session_state.is_running:
         with id_ui.container(border=True):
             st.markdown("<div class='agent-header head-id'>🪪 P3AI Identity Agent <span class='micro-text' style='margin-left:auto; margin-bottom:0;'>DID MATCH: 99.8%</span></div>", unsafe_allow_html=True)
             st.success(f"✅ Polygon ID Validated: `{st.session_state.agent_did}`")
-            st.markdown("**SUBJECT:** John Doe | **DOB:** 11-04-1988")
-            st.markdown("🩸 **BLOOD GROUP:** O-Negative (Universal)")
+            st.markdown("**SUBJECT:** Shriansh Vikram Singh | **DOB:** 16-11-2005")
+            st.markdown("🩸 **BLOOD GROUP:** O-Positive (Universal)")
             st.error("⚠️ **CRITICAL ALLERGY:** Penicillin G")
 
         with fin_ui.container(border=True):
@@ -176,7 +243,7 @@ if st.session_state.is_running:
                 st.warning("🧠 Neural Net Audio Processing...")
                 st.session_state.comms_log.insert(0, "> [SCRIBE] NLP Translation active...")
                 try:
-                    msg = HumanMessage(content=f"Translate to English if necessary, format this raw audio into a strict, bulleted MIST report (Mechanism, Injuries, Signs, Treatment). Keep it extremely brief. Raw text: {notes}")
+                    msg = HumanMessage(content=f"You are a strict medical AI. Convert this raw audio into a single MIST report. Output exactly ONE block of text. DO NOT repeat yourself. Format exactly like this and nothing else:\n* Mechanism: [text]\n* Injuries: [text]\n* Signs: [text]\n* Treatment: [text]\n\nRaw audio: {notes}")
                     res = llm.invoke([msg])
                     st.session_state.mist_report = res.content
                     st.session_state.last_notes = notes

@@ -37,7 +37,7 @@ class _DashboardScreenState extends State<DashboardScreen> {
   final TextEditingController _notesController = TextEditingController();
 
   // 🚨 Leave as your laptop's Wi-Fi IP!
-  final String apiUrl = "http://10.222.212.150:8000/telemetry";
+  final String apiUrl = "http://10.99.105.16:8000/telemetry";
   final ImagePicker _picker = ImagePicker();
 
   void _triggerSOS() {
@@ -59,6 +59,7 @@ class _DashboardScreenState extends State<DashboardScreen> {
       _timer?.cancel();
       setState(() { _isSyncing = false; _sosTriggered = false; });
       return;
+    
     }
     setState(() => _isSyncing = true);
     _sendPayload(); 
@@ -72,6 +73,7 @@ class _DashboardScreenState extends State<DashboardScreen> {
         locationSettings: const LocationSettings(accuracy: LocationAccuracy.high, timeLimit: Duration(seconds: 2))
       );
       lat = pos.latitude; lon = pos.longitude;
+
     } catch (_) {}
 
     try {

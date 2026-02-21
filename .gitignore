@@ -1,0 +1,4 @@
+telemetry.json
+__pycache__/
+.env
+identity_credential.json

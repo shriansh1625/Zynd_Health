@@ -21,7 +21,7 @@ except ImportError:
 load_dotenv()
 
 # 🚨 THE BRAIN: Add your API key here!
-os.environ['GOOGLE_API_KEY'] = "AIzaSyCf4dC4_aolp3N1KC6ySo97r5jBZUFoTA4"
+os.environ['GOOGLE_API_KEY'] = ""
 llm = ChatGoogleGenerativeAI(model="gemini-2.5-flash", temperature=0.1)
 
 # --- DECENTRALIZED AGENT INITIALIZATION ---

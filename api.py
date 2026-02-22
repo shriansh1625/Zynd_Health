@@ -12,8 +12,8 @@ TWILIO_AUTH_TOKEN = ""
 TWILIO_PHONE_NUMBER = "" # Your Twilio bot number
 
 # Put your teammates' VERIFIED phone numbers here (Include +91 for India)
-FAMILY_PHONE = "+919451297133"     # The phone that gets the SMS map link
-AMBULANCE_PHONE = "+919717334577"  # The phone that gets the AI voice call
+FAMILY_PHONE = ""     # The phone that gets the SMS map link
+AMBULANCE_PHONE = ""  # The phone that gets the AI voice call
 
 # --- SYSTEM STATE ---
 # This prevents the AI from spamming the phone 100 times!

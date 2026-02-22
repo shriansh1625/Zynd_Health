@@ -7,9 +7,9 @@ app = FastAPI()
 
 # --- 🚨 TWILIO CONFIGURATION 🚨 ---
 # Paste the keys you copied from the Twilio Console
-TWILIO_ACCOUNT_SID = "AC72dc5729b6e1124a3398b82b082002b6" # Starts with AC
-TWILIO_AUTH_TOKEN = "9d25f2a9aac694e3b74c2a7c18414a5d"
-TWILIO_PHONE_NUMBER = "+13344580503" # Your Twilio bot number
+TWILIO_ACCOUNT_SID = "" # Starts with AC
+TWILIO_AUTH_TOKEN = ""
+TWILIO_PHONE_NUMBER = "" # Your Twilio bot number
 
 # Put your teammates' VERIFIED phone numbers here (Include +91 for India)
 FAMILY_PHONE = "+919451297133"     # The phone that gets the SMS map link
